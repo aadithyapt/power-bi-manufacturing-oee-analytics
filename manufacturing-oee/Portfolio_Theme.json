@@ -1,14 +1,14 @@
 {
-  "name": "Portfolio Analytics \u2014 Navy & Teal",
+  "name": "Manufacturing Operations - Graphite and Amber",
   "dataColors": [
-    "#087F83",
-    "#2B77BD",
-    "#D59635",
-    "#91B5C6",
-    "#7568AB",
-    "#203D56"
+    "#F2BD45",
+    "#8B9AA9",
+    "#E17B56",
+    "#6D9DA6",
+    "#B8C4CC",
+    "#C4A068"
   ],
-  "background": "#EEF3F7",
-  "foreground": "#18334B",
-  "tableAccent": "#087F83"
+  "background": "#202327",
+  "foreground": "#F6F6F3",
+  "tableAccent": "#F2BD45"
 }
