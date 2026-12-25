@@ -1,0 +1,17 @@
+Planned Minutes Total = SUM(Production[Planned Minutes])
+
+Downtime Minutes Total = SUM(Production[Downtime Minutes])
+
+Run Minutes = [Planned Minutes Total] - [Downtime Minutes Total]
+
+Total Units Produced = SUM(Production[Total Units])
+
+Good Units Produced = SUM(Production[Good Units])
+
+Availability = DIVIDE([Run Minutes], [Planned Minutes Total])
+
+Performance = DIVIDE(SUMX(Production, Production[Ideal Cycle Minutes] * Production[Total Units]), [Run Minutes])
+
+Quality = DIVIDE([Good Units Produced], [Total Units Produced])
+
+OEE = DIVIDE(SUMX(Production, Production[Ideal Cycle Minutes] * Production[Good Units]), [Planned Minutes Total])
