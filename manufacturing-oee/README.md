@@ -2,7 +2,9 @@
 
 I use Power BI to monitor equipment effectiveness, downtime, output and quality across manufacturing lines. This case study uses 90 synthetic line-day records.
 
-![Data-derived OEE report design preview](dashboard_preview.png)
+![Data-derived interactive dashboard design](dashboard_preview.png)
+
+**[Explore the interactive dashboard](dashboard.html)** — download the HTML file and open it in a browser. Use the filter and Reset button to explore the calculated views offline.
 
 | KPI | Overall value |
 |---|---:|
@@ -17,6 +19,8 @@ I use Power BI to monitor equipment effectiveness, downtime, output and quality 
 - [Production dataset](production.csv), [Power Query](production_embedded.pq), [DAX measures](measures.dax).
 - [Line-level output](oee_by_line.csv) and [daily output](oee_by_date.csv).
 - [Dashboard design preview](dashboard_preview.png): calculated independently from the dataset, not a Power BI Desktop screenshot.
+
+- [Portfolio report theme](Portfolio_Theme.json): optional navy, teal and blue palette for **View → Themes → Browse for themes** in Power BI Desktop.
 
 ## Opening and validating
 
